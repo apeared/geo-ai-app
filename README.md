@@ -15,7 +15,7 @@
 | ۷ مخاطرات (سیل) | [app07-hazards](https://github.com/apeared/app07-hazards) | ۲ |
 | ۸ تحلیلگر زبان طبیعی | [app08-nl-analyst](https://github.com/apeared/app08-nl-analyst) | با دروازه پروژه ۱۱ |
 | ۹ پایش مزارع | [app09-farm-monitoring](https://github.com/apeared/app09-farm-monitoring) | ۲ |
-| ۱۰ مستندسازی و دمو | [app10-platform-docs](https://github.com/apeared/app10-platform-docs) | ۱ |
+| ۱۰ مستندسازی و دمو | [app10-platform-openCV](https://github.com/apeared/app10-platform-openCV) | ۱ |
 
 ## ساختار این ریپو
 
